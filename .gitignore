@@ -1,1 +1,5 @@
-
+# Ignore large electoral roll datasets
+*.csv
+*.parquet
+*.xlsx
+data/
